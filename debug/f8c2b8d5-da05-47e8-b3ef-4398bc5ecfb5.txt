@@ -1,0 +1,259 @@
+2026-04-21T09:02:09.720Z [DEBUG] MDM settings load completed in 36ms
+2026-04-21T09:02:09.790Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\AbbasAli\.claude\.claude\settings.json
+2026-04-21T09:02:09.794Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\AbbasAli\.claude\.claude\settings.local.json
+2026-04-21T09:02:09.798Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-04-21T09:02:09.801Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-04-21T09:02:09.807Z [DEBUG] [init] configureGlobalMTLS starting
+2026-04-21T09:02:09.809Z [DEBUG] [init] configureGlobalMTLS complete
+2026-04-21T09:02:09.811Z [DEBUG] [init] configureGlobalAgents starting
+2026-04-21T09:02:09.814Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-04-21T09:02:09.819Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+2026-04-21T09:02:09.834Z [DEBUG] CA certs: system store returned empty
+2026-04-21T09:02:09.838Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-21T09:02:09.840Z [DEBUG] [init] configureGlobalAgents complete
+2026-04-21T09:02:09.844Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-04-21T09:02:09.851Z [DEBUG] Error log sink initialized
+2026-04-21T09:02:09.879Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-04-21T09:02:09.890Z [DEBUG] [STARTUP] Running setup()...
+2026-04-21T09:02:09.899Z [DEBUG] Loading skills from: managed=C:\Program Files\ClaudeCode\.claude\skills, user=C:\Users\AbbasAli\.claude\skills, project=[]
+2026-04-21T09:02:09.906Z [DEBUG] Error log sink initialized
+2026-04-21T09:02:09.932Z [DEBUG] [Claude in Chrome] Found chrome profiles: Default
+2026-04-21T09:02:09.938Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-04-21T09:02:09.940Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-04-21T09:02:09.942Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-04-21T09:02:09.945Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-04-21T09:02:09.947Z [DEBUG] Total plugin skills loaded: 0
+2026-04-21T09:02:09.949Z [DEBUG] Total plugin commands loaded: 0
+2026-04-21T09:02:09.951Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\commands: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\commands'
+2026-04-21T09:02:09.953Z [DEBUG] Failed to stat directory C:\Users\AbbasAli\.claude\commands: ENOENT: no such file or directory, stat 'C:\Users\AbbasAli\.claude\commands'
+2026-04-21T09:02:09.956Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\agents: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\agents'
+2026-04-21T09:02:09.958Z [DEBUG] Failed to stat directory C:\Users\AbbasAli\.claude\agents: ENOENT: no such file or directory, stat 'C:\Users\AbbasAli\.claude\agents'
+2026-04-21T09:02:09.961Z [DEBUG] Total plugin agents loaded: 0
+2026-04-21T09:02:09.969Z [DEBUG] [STARTUP] setup() completed in 77ms
+2026-04-21T09:02:09.971Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-04-21T09:02:09.978Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-04-21T09:02:09.986Z [DEBUG] [Claude in Chrome] Found brave profiles: Default
+2026-04-21T09:02:09.988Z [DEBUG] Loaded 1 unique skills (1 unconditional, 0 conditional, managed: 0, user: 1, project: 0, additional: 0, legacy commands: 0)
+2026-04-21T09:02:09.990Z [DEBUG] getSkills returning: 1 skill dir commands, 0 plugin skills, 10 bundled skills, 0 builtin plugin skills
+2026-04-21T09:02:09.995Z [DEBUG] [STARTUP] Commands and agents loaded in 22ms
+2026-04-21T09:02:10.001Z [DEBUG] [STARTUP] Running showSetupScreens()...
+2026-04-21T09:02:10.470Z [DEBUG] [Claude in Chrome] Found edge profiles: Default, Profile 1
+2026-04-21T09:02:10.473Z [DEBUG] Git remote URL: null
+2026-04-21T09:02:10.474Z [DEBUG] No git remote URL found
+2026-04-21T09:02:10.494Z [DEBUG] [Claude in Chrome] Extension not found in any browser
+2026-04-21T09:02:10.500Z [DEBUG] Cleared CA certificates cache
+2026-04-21T09:02:10.502Z [DEBUG] Cleared mTLS configuration cache
+2026-04-21T09:02:10.503Z [DEBUG] Cleared proxy agent cache
+2026-04-21T09:02:10.504Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-04-21T09:02:10.506Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+2026-04-21T09:02:10.507Z [DEBUG] CA certs: system store returned empty
+2026-04-21T09:02:10.509Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-21T09:02:10.510Z [DEBUG] Grove: Using fresh cached config
+2026-04-21T09:02:10.512Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2026-04-21T09:02:10.520Z [DEBUG] [keybindings] KeybindingSetup initialized with 157 bindings, 0 warnings
+2026-04-21T09:02:10.562Z [DEBUG] [keybindings] Watching for changes to C:\Users\AbbasAli\.claude\keybindings.json
+2026-04-21T09:02:10.576Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-04-21T09:02:10.578Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-04-21T09:02:10.650Z [DEBUG] DECRQM(2026): status=0 → sync unsupported
+2026-04-21T09:02:10.654Z [DEBUG] XTVERSION: no reply (terminal ignored query)
+2026-04-21T09:02:10.655Z [DEBUG] DECSTBM: gated (TMUX=unset ZELLIJ=unset TERM_PROGRAM=unset TERM=unset)
+2026-04-21T09:02:11.086Z [DEBUG] [STARTUP] showSetupScreens() completed in 1083ms
+2026-04-21T09:02:11.089Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-04-21T09:02:11.093Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-04-21T09:02:11.096Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-04-21T09:02:11.099Z [DEBUG] Starting background startup prefetches
+2026-04-21T09:02:11.102Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-04-21T09:02:11.105Z [DEBUG] [API:auth] OAuth token check starting
+2026-04-21T09:02:11.108Z [DEBUG] [Bootstrap] Fetching
+2026-04-21T09:02:11.116Z [DEBUG] [STARTUP] MCP configs resolved in 70ms (awaited at +1236ms)
+2026-04-21T09:02:11.124Z [DEBUG] [Reconnection] computeInitialTeamContext: No teammate context set (not a teammate)
+2026-04-21T09:02:11.167Z [DEBUG] Preserving file permissions: 100666
+2026-04-21T09:02:11.170Z [DEBUG] Writing to temp file: C:\Users\AbbasAli\.claude.json.tmp.2160.1776762131167
+2026-04-21T09:02:11.179Z [DEBUG] Temp file written successfully, size: 24917 bytes
+2026-04-21T09:02:11.183Z [DEBUG] Applied original permissions to temp file
+2026-04-21T09:02:11.186Z [DEBUG] Renaming C:\Users\AbbasAli\.claude.json.tmp.2160.1776762131167 to C:\Users\AbbasAli\.claude.json
+2026-04-21T09:02:11.193Z [DEBUG] File C:\Users\AbbasAli\.claude.json written atomically
+2026-04-21T09:02:11.197Z [DEBUG] Total LSP servers loaded: 0
+2026-04-21T09:02:11.201Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-04-21T09:02:11.205Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-04-21T09:02:11.208Z [DEBUG] LSP manager initialized with 0 servers
+2026-04-21T09:02:11.214Z [DEBUG] LSP server manager initialized successfully
+2026-04-21T09:02:11.217Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-04-21T09:02:11.266Z [DEBUG] [keybindings] KeybindingSetup initialized with 157 bindings, 0 warnings
+2026-04-21T09:02:11.353Z [DEBUG] [FileIndex] getProjectFiles called, respectGitignore=true
+2026-04-21T09:02:11.357Z [DEBUG] [FileIndex] getFilesUsingGit called
+2026-04-21T09:02:11.454Z [DEBUG] [claudeai-mcp] Fetching from https://api.anthropic.com/v1/mcp_servers?limit=1000
+2026-04-21T09:02:11.461Z [DEBUG] [REPL:mount] REPL mounted, disabled=false
+2026-04-21T09:02:11.467Z [DEBUG] performStartupChecks called
+2026-04-21T09:02:11.470Z [DEBUG] Starting background plugin installations
+2026-04-21T09:02:11.490Z [DEBUG] Preserving file permissions: 100666
+2026-04-21T09:02:11.493Z [DEBUG] Writing to temp file: C:\Users\AbbasAli\.claude.json.tmp.2160.1776762131490
+2026-04-21T09:02:11.501Z [DEBUG] Temp file written successfully, size: 24918 bytes
+2026-04-21T09:02:11.505Z [DEBUG] Applied original permissions to temp file
+2026-04-21T09:02:11.508Z [DEBUG] Renaming C:\Users\AbbasAli\.claude.json.tmp.2160.1776762131490 to C:\Users\AbbasAli\.claude.json
+2026-04-21T09:02:11.514Z [DEBUG] File C:\Users\AbbasAli\.claude.json written atomically
+2026-04-21T09:02:11.520Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-04-21T09:02:11.569Z [DEBUG] High write ratio: blit=0, write=1202 (100.0% writes), screen=20x237
+2026-04-21T09:02:11.581Z [DEBUG] Official marketplace auto-install skipped: already_attempted
+2026-04-21T09:02:11.585Z [DEBUG] performBackgroundPluginInstallations called
+2026-04-21T09:02:14.313Z [DEBUG] getSkills returning: 1 skill dir commands, 0 plugin skills, 10 bundled skills, 0 builtin plugin skills
+2026-04-21T09:02:14.317Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=disabled disabledBySettings=false model=claude-sonnet-4-6 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=false canEnterAuto=false
+2026-04-21T09:02:14.320Z [WARN] auto mode disabled: tengu_auto_mode_config.enabled === "disabled" (circuit breaker)
+2026-04-21T09:02:14.484Z [DEBUG] AutoUpdaterWrapper: Installation type: native
+2026-04-21T09:02:14.499Z [DEBUG] [auto-mode] kickOutOfAutoIfNeeded applying: ctx.mode=default ctx.prePlanMode=undefined reason=circuit-breaker
+2026-04-21T09:02:14.502Z [DEBUG] [auto-mode] verifyAutoModeGateAccess setAvailable: true -> false
+2026-04-21T09:02:14.508Z [DEBUG] [API:auth] OAuth token check complete
+2026-04-21T09:02:14.519Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=8e21e130-9b94-46fe-8b95-8b4099dee18b source=quota_check
+2026-04-21T09:02:20.026Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\output-styles: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\output-styles'
+2026-04-21T09:02:20.029Z [DEBUG] Failed to stat directory C:\Users\AbbasAli\.claude\output-styles: ENOENT: no such file or directory, stat 'C:\Users\AbbasAli\.claude\output-styles'
+2026-04-21T09:02:20.032Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\skills: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\skills'
+2026-04-21T09:02:20.035Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\workflows: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\workflows'
+2026-04-21T09:02:20.037Z [DEBUG] Failed to stat directory C:\Users\AbbasAli\.claude\workflows: ENOENT: no such file or directory, stat 'C:\Users\AbbasAli\.claude\workflows'
+2026-04-21T09:02:20.040Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\routines: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\routines'
+2026-04-21T09:02:20.043Z [DEBUG] Failed to stat directory C:\Users\AbbasAli\.claude\routines: ENOENT: no such file or directory, stat 'C:\Users\AbbasAli\.claude\routines'
+2026-04-21T09:02:20.046Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-04-21T09:02:20.213Z [DEBUG] [Bootstrap] Fetch ok
+2026-04-21T09:02:20.217Z [DEBUG] [Bootstrap] Cache unchanged, skipping write
+2026-04-21T09:02:20.223Z [DEBUG] Org fast mode: enabled
+2026-04-21T09:02:20.226Z [DEBUG] [claudeai-mcp] Fetched 1 servers
+2026-04-21T09:02:20.236Z [DEBUG] Watching for changes in skill/command directories: C:\Users\AbbasAli\.claude\skills...
+2026-04-21T09:02:20.243Z [DEBUG] MCP server "claude.ai Google Drive": Initializing claude.ai proxy transport for server mcpsrv_01791tVVfsps1jKEcyZ9AsmW
+2026-04-21T09:02:20.246Z [DEBUG] MCP server "claude.ai Google Drive": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01791tVVfsps1jKEcyZ9AsmW
+2026-04-21T09:02:20.250Z [DEBUG] MCP server "claude.ai Google Drive": claude.ai proxy transport created successfully
+2026-04-21T09:02:20.262Z [DEBUG] MCP server "claude.ai Google Drive": Starting connection with timeout of 30000ms
+2026-04-21T09:02:20.274Z [DEBUG] Preserving file permissions: 100666
+2026-04-21T09:02:20.277Z [DEBUG] Writing to temp file: C:\Users\AbbasAli\.claude.json.tmp.2160.1776762140274
+2026-04-21T09:02:20.285Z [DEBUG] Temp file written successfully, size: 24918 bytes
+2026-04-21T09:02:20.289Z [DEBUG] Applied original permissions to temp file
+2026-04-21T09:02:20.291Z [DEBUG] Renaming C:\Users\AbbasAli\.claude.json.tmp.2160.1776762140274 to C:\Users\AbbasAli\.claude.json
+2026-04-21T09:02:20.296Z [DEBUG] File C:\Users\AbbasAli\.claude.json written atomically
+2026-04-21T09:02:20.300Z [DEBUG] Watching for changes in setting files C:\Users\AbbasAli\.claude\settings.json...
+2026-04-21T09:02:20.429Z [DEBUG] [FileIndex] git ls-files (tracked) took 9069ms
+2026-04-21T09:02:20.436Z [DEBUG] Ripgrep first use test: PASSED (mode=embedded, path=C:\Users\AbbasAli\.local\bin\claude.exe)
+2026-04-21T09:02:20.442Z [DEBUG] rg error (signal=undefined, code=2, stderr: rg: C:\Users\AbbasAli\.claude\plugins\cache: IO error for operation on C:\Users\AbbasAli\.claude\plugins\cache: The system cannot find the file specified. (os error 2)
+), 0 results
+2026-04-21T09:02:20.490Z [DEBUG] No CLAUDE.md/rules files found
+2026-04-21T09:02:20.558Z [DEBUG] [LSP MANAGER] reinitializeLspServerManager() called
+2026-04-21T09:02:20.561Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-04-21T09:02:20.564Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-04-21T09:02:20.567Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 2)
+2026-04-21T09:02:20.571Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2026-04-21T09:02:20.574Z [DEBUG] Total LSP servers loaded: 0
+2026-04-21T09:02:20.577Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-04-21T09:02:20.579Z [DEBUG] LSP manager initialized with 0 servers
+2026-04-21T09:02:20.582Z [DEBUG] LSP server manager initialized successfully
+2026-04-21T09:02:20.585Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-04-21T09:02:20.588Z [DEBUG] [FileIndex] git ls-files: 348 tracked files in 9231ms
+2026-04-21T09:02:20.694Z [DEBUG] [FileIndex] using git ls-files result (348 files)
+2026-04-21T09:02:20.705Z [DEBUG] [FileIndex] cache refresh completed in 9352ms
+2026-04-21T09:02:20.863Z [DEBUG] MCP server "claude.ai Google Drive": claude.ai proxy connection failed after 621ms: Streamable HTTP error: Error POSTing to endpoint: {"type":"error","error":{"type":"authentication_error","message":"MCP server requires authentication but no OAuth token is configured."},"request_id":"req_011CaGePXrPEYujHfk4ZAQGz"}
+2026-04-21T09:02:20.867Z [ERROR] MCP server "claude.ai Google Drive" Error: Streamable HTTP error: Error POSTing to endpoint: {"type":"error","error":{"type":"authentication_error","message":"MCP server requires authentication but no OAuth token is configured."},"request_id":"req_011CaGePXrPEYujHfk4ZAQGz"}
+2026-04-21T09:02:20.872Z [DEBUG] MCP server "claude.ai Google Drive": Authentication required for claude.ai proxy server
+2026-04-21T09:02:21.048Z [DEBUG] Checking for native installer update to version 2.1.116
+2026-04-21T09:02:21.057Z [DEBUG] Found 2.1.116 at C:\Users\AbbasAli\.local\bin\claude.exe, skipping install
+2026-04-21T09:02:21.079Z [DEBUG] [FileIndex] background untracked fetch: 10 files
+2026-04-21T09:02:21.085Z [DEBUG] [FileIndex] rebuilt index with 348 tracked + 10 untracked files
+2026-04-21T09:02:21.518Z [DEBUG] [mcp-registry] Loaded 197 official MCP URLs (legacy)
+2026-04-21T09:02:28.539Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-04-21T09:02:28.544Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-04-21T09:02:28.547Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-04-21T09:02:28.550Z [DEBUG] Sending 11 skills via attachment (initial, 11 total sent)
+2026-04-21T09:02:28.553Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-04-21T09:02:28.556Z [WARN] [3P telemetry] Event dropped (no event logger initialized): user_prompt
+2026-04-21T09:02:28.560Z [DEBUG] FileHistory: Added snapshot for 975fdf99-9521-440f-8a22-58655bb297ec, tracking 0 files
+2026-04-21T09:02:28.567Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-04-21T09:02:28.573Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.116.214; cc_entrypoint=cli; cch=00000;
+2026-04-21T09:02:28.579Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-04-21T09:02:28.581Z [DEBUG] [API:auth] OAuth token check starting
+2026-04-21T09:02:28.584Z [DEBUG] Total plugin output styles loaded: 0
+2026-04-21T09:02:28.590Z [DEBUG] [API:auth] OAuth token check complete
+2026-04-21T09:02:28.597Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=987091b3-88b0-4798-a00a-458656c13013 source=generate_session_title
+2026-04-21T09:02:28.604Z [DEBUG] autocompact: tokens=981 threshold=167000 effectiveWindow=180000
+2026-04-21T09:02:28.614Z [DEBUG] Dynamic tool loading: 0/22 deferred tools included
+2026-04-21T09:02:28.618Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.116.214; cc_entrypoint=cli; cch=00000;
+2026-04-21T09:02:28.622Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-04-21T09:02:28.624Z [DEBUG] [API:auth] OAuth token check starting
+2026-04-21T09:02:28.627Z [DEBUG] [API:auth] OAuth token check complete
+2026-04-21T09:02:28.634Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=f36f48b0-8645-44f2-989c-d035fcc505aa source=repl_main_thread
+2026-04-21T09:02:29.482Z [DEBUG] Stream started - received first chunk
+2026-04-21T09:02:31.993Z [DEBUG] Stream started - received first chunk
+2026-04-21T09:02:38.474Z [DEBUG] High write ratio: blit=0, write=2713 (100.0% writes), screen=58x237
+2026-04-21T09:02:38.491Z [DEBUG] Preserving file permissions: 100666
+2026-04-21T09:02:38.495Z [DEBUG] Writing to temp file: C:\Users\AbbasAli\.claude.json.tmp.2160.1776762158491
+2026-04-21T09:02:38.502Z [DEBUG] Temp file written successfully, size: 24940 bytes
+2026-04-21T09:02:38.507Z [DEBUG] Applied original permissions to temp file
+2026-04-21T09:02:38.510Z [DEBUG] Renaming C:\Users\AbbasAli\.claude.json.tmp.2160.1776762158491 to C:\Users\AbbasAli\.claude.json
+2026-04-21T09:02:38.517Z [DEBUG] File C:\Users\AbbasAli\.claude.json written atomically
+2026-04-21T09:02:56.533Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-04-21T09:02:56.538Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-04-21T09:02:56.541Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-04-21T09:02:56.545Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-04-21T09:02:56.549Z [DEBUG] FileHistory: Making snapshot for message 03ee0e7e-edf7-4087-973e-64342a01e5bb
+2026-04-21T09:02:56.552Z [DEBUG] FileHistory: Added snapshot for 03ee0e7e-edf7-4087-973e-64342a01e5bb, tracking 0 files
+2026-04-21T09:02:56.559Z [DEBUG] autocompact: tokens=20169 threshold=167000 effectiveWindow=180000
+2026-04-21T09:02:56.564Z [DEBUG] Dynamic tool loading: 0/22 deferred tools included
+2026-04-21T09:02:56.568Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.116.214; cc_entrypoint=cli; cch=00000;
+2026-04-21T09:02:56.575Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-04-21T09:02:56.579Z [DEBUG] [API:auth] OAuth token check starting
+2026-04-21T09:02:56.584Z [DEBUG] [API:auth] OAuth token check complete
+2026-04-21T09:02:56.591Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=6f4b4196-12e5-49f6-888f-eac6120a5f12 source=repl_main_thread
+2026-04-21T09:02:56.630Z [DEBUG] High write ratio: blit=0, write=3090 (100.0% writes), screen=63x237
+2026-04-21T09:02:58.521Z [DEBUG] Stream started - received first chunk
+2026-04-21T09:02:59.872Z [DEBUG] High write ratio: blit=0, write=3147 (100.0% writes), screen=65x237
+2026-04-21T09:02:59.876Z [DEBUG] Full reset (shrink->below): prevHeight=67, nextHeight=65, viewport=66
+2026-04-21T09:03:02.794Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-04-21T09:03:02.797Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-04-21T09:03:02.800Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-04-21T09:03:02.803Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-04-21T09:03:02.808Z [DEBUG] autocompact: tokens=20022 threshold=167000 effectiveWindow=180000
+2026-04-21T09:03:02.813Z [DEBUG] Dynamic tool loading: 0/22 deferred tools included
+2026-04-21T09:03:02.818Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.116.214; cc_entrypoint=cli; cch=00000;
+2026-04-21T09:03:02.823Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-04-21T09:03:02.826Z [DEBUG] [API:auth] OAuth token check starting
+2026-04-21T09:03:02.830Z [DEBUG] [API:auth] OAuth token check complete
+2026-04-21T09:03:02.837Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=198be6f2-edbd-49af-b254-9a372ac43f07 source=repl_main_thread
+2026-04-21T09:03:05.594Z [DEBUG] Stream started - received first chunk
+2026-04-21T09:03:05.999Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-04-21T09:03:06.001Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-04-21T09:03:06.004Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-04-21T09:03:06.007Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-04-21T09:03:06.049Z [DEBUG] autocompact: tokens=22853 threshold=167000 effectiveWindow=180000
+2026-04-21T09:03:06.053Z [DEBUG] Dynamic tool loading: 0/22 deferred tools included
+2026-04-21T09:03:06.057Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.116.214; cc_entrypoint=cli; cch=00000;
+2026-04-21T09:03:06.062Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-04-21T09:03:06.064Z [DEBUG] [API:auth] OAuth token check starting
+2026-04-21T09:03:06.067Z [DEBUG] [API:auth] OAuth token check complete
+2026-04-21T09:03:06.071Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=2efdcddf-e186-46a7-a038-9a5117ebb37b source=repl_main_thread
+2026-04-21T09:03:08.688Z [DEBUG] Stream started - received first chunk
+2026-04-21T09:03:16.152Z [DEBUG] High write ratio: blit=0, write=5405 (100.0% writes), screen=105x237
+2026-04-21T09:03:16.223Z [DEBUG] Preserving file permissions: 100666
+2026-04-21T09:03:16.225Z [DEBUG] Writing to temp file: C:\Users\AbbasAli\.claude.json.tmp.2160.1776762196222
+2026-04-21T09:03:16.235Z [DEBUG] Temp file written successfully, size: 24963 bytes
+2026-04-21T09:03:16.239Z [DEBUG] Applied original permissions to temp file
+2026-04-21T09:03:16.242Z [DEBUG] Renaming C:\Users\AbbasAli\.claude.json.tmp.2160.1776762196222 to C:\Users\AbbasAli\.claude.json
+2026-04-21T09:03:16.249Z [DEBUG] File C:\Users\AbbasAli\.claude.json written atomically
+2026-04-21T09:06:16.187Z [DEBUG] autocompact: tokens=24078 threshold=167000 effectiveWindow=180000
+2026-04-21T09:06:16.200Z [DEBUG] Dynamic tool loading: 0/22 deferred tools included
+2026-04-21T09:06:16.206Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.116.214; cc_entrypoint=cli; cch=00000;
+2026-04-21T09:06:16.215Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-04-21T09:06:16.220Z [DEBUG] [API:auth] OAuth token check starting
+2026-04-21T09:06:16.227Z [DEBUG] [API:auth] OAuth token check complete
+2026-04-21T09:06:16.237Z [DEBUG] [API REQUEST] /v1/messages x-client-request-id=cea7fb1f-3348-40e8-a59c-74b89d29f93b source=away_summary
+2026-04-21T09:06:18.371Z [DEBUG] Stream started - received first chunk
+2026-04-21T09:06:19.325Z [DEBUG] Forked agent [away_summary] received message: type=assistant
+2026-04-21T09:06:19.396Z [DEBUG] Forked agent [away_summary] finished: 1 messages, types=[assistant], totalUsage: input=72 output=37 cacheRead=23624 cacheCreate=388
+2026-04-21T09:06:42.834Z [DEBUG] Plugin autoupdate: checking installed plugins
+2026-04-21T09:23:16.702Z [DEBUG] Preserving file permissions: 100666
+2026-04-21T09:23:16.712Z [DEBUG] Writing to temp file: C:\Users\AbbasAli\.claude.json.tmp.2160.1776763396696
+2026-04-21T09:23:16.723Z [DEBUG] Temp file written successfully, size: 24963 bytes
+2026-04-21T09:23:16.728Z [DEBUG] Applied original permissions to temp file
+2026-04-21T09:23:16.731Z [DEBUG] Renaming C:\Users\AbbasAli\.claude.json.tmp.2160.1776763396696 to C:\Users\AbbasAli\.claude.json
+2026-04-21T09:23:16.741Z [DEBUG] File C:\Users\AbbasAli\.claude.json written atomically
+2026-04-21T09:32:21.389Z [DEBUG] Checking for native installer update to version 2.1.116
+2026-04-21T09:32:21.414Z [DEBUG] Found 2.1.116 at C:\Users\AbbasAli\.local\bin\claude.exe, skipping install
+2026-04-21T10:27:01.909Z [ERROR] Error: Error: Failed to fetch version from https://downloads.claude.ai/claude-code-releases/latest: ECONNREFUSED
+    at fnf (B:/~BUN/root/src/entrypoints/cli.js:2806:16962)
+    at processTicksAndRejections (native:7:39)
+2026-04-21T10:27:01.919Z [ERROR] Error: Error: Failed to fetch version from https://downloads.claude.ai/claude-code-releases/latest: ECONNREFUSED
+    at fnf (B:/~BUN/root/src/entrypoints/cli.js:2806:16962)
+    at processTicksAndRejections (native:7:39)

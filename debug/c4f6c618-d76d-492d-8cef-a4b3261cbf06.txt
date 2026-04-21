@@ -1,0 +1,88 @@
+2026-04-21T08:40:29.127Z [DEBUG] MDM settings load completed in 62ms
+2026-04-21T08:40:29.373Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\AbbasAli\.claude\.claude\settings.json
+2026-04-21T08:40:29.376Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Users\AbbasAli\.claude\.claude\settings.local.json
+2026-04-21T08:40:29.379Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: C:\Program Files\ClaudeCode\managed-settings.json
+2026-04-21T08:40:29.382Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-04-21T08:40:29.387Z [DEBUG] [init] configureGlobalMTLS starting
+2026-04-21T08:40:29.389Z [DEBUG] [init] configureGlobalMTLS complete
+2026-04-21T08:40:29.390Z [DEBUG] [init] configureGlobalAgents starting
+2026-04-21T08:40:29.392Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-04-21T08:40:29.396Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+2026-04-21T08:40:29.408Z [DEBUG] CA certs: system store returned empty
+2026-04-21T08:40:29.410Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-21T08:40:29.412Z [DEBUG] [init] configureGlobalAgents complete
+2026-04-21T08:40:29.414Z [DEBUG] Using bash path: "C:\Program Files\Git\bin\bash.exe"
+2026-04-21T08:40:29.420Z [DEBUG] Error log sink initialized
+2026-04-21T08:40:29.449Z [DEBUG] [claudeai-mcp] Fetching from https://api.anthropic.com/v1/mcp_servers?limit=1000
+2026-04-21T08:40:29.465Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-04-21T08:40:29.517Z [DEBUG] [STARTUP] Running setup()...
+2026-04-21T08:40:29.535Z [DEBUG] Loading skills from: managed=C:\Program Files\ClaudeCode\.claude\skills, user=C:\Users\AbbasAli\.claude\skills, project=[]
+2026-04-21T08:40:29.539Z [DEBUG] Error log sink initialized
+2026-04-21T08:40:29.549Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-04-21T08:40:29.552Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-04-21T08:40:29.554Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-04-21T08:40:29.556Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-04-21T08:40:29.558Z [DEBUG] Total plugin skills loaded: 0
+2026-04-21T08:40:29.560Z [DEBUG] Total plugin commands loaded: 0
+2026-04-21T08:40:29.563Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\commands: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\commands'
+2026-04-21T08:40:29.565Z [DEBUG] Failed to stat directory C:\Users\AbbasAli\.claude\commands: ENOENT: no such file or directory, stat 'C:\Users\AbbasAli\.claude\commands'
+2026-04-21T08:40:29.568Z [DEBUG] Failed to stat directory C:\Program Files\ClaudeCode\.claude\agents: ENOENT: no such file or directory, stat 'C:\Program Files\ClaudeCode\.claude\agents'
+2026-04-21T08:40:29.569Z [DEBUG] Failed to stat directory C:\Users\AbbasAli\.claude\agents: ENOENT: no such file or directory, stat 'C:\Users\AbbasAli\.claude\agents'
+2026-04-21T08:40:29.572Z [DEBUG] Total plugin agents loaded: 0
+2026-04-21T08:40:29.601Z [DEBUG] [STARTUP] setup() completed in 80ms
+2026-04-21T08:40:29.603Z [DEBUG] Cleared CA certificates cache
+2026-04-21T08:40:29.604Z [DEBUG] Cleared mTLS configuration cache
+2026-04-21T08:40:29.606Z [DEBUG] Cleared proxy agent cache
+2026-04-21T08:40:29.608Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-04-21T08:40:29.609Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+2026-04-21T08:40:29.611Z [DEBUG] CA certs: system store returned empty
+2026-04-21T08:40:29.613Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-21T08:40:29.616Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-04-21T08:40:29.621Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-04-21T08:40:30.165Z [DEBUG] Git remote URL: null
+2026-04-21T08:40:30.167Z [DEBUG] No git remote URL found
+2026-04-21T08:40:30.189Z [DEBUG] Loaded 1 unique skills (1 unconditional, 0 conditional, managed: 0, user: 1, project: 0, additional: 0, legacy commands: 0)
+2026-04-21T08:40:30.192Z [DEBUG] getSkills returning: 1 skill dir commands, 0 plugin skills, 10 bundled skills, 0 builtin plugin skills
+2026-04-21T08:40:30.198Z [DEBUG] [STARTUP] Commands and agents loaded in 581ms
+2026-04-21T08:40:30.201Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-04-21T08:40:30.203Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-04-21T08:40:30.204Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-04-21T08:40:30.206Z [DEBUG] Starting background startup prefetches
+2026-04-21T08:40:30.208Z [DEBUG] [Bootstrap] Fetching
+2026-04-21T08:40:30.218Z [DEBUG] [STARTUP] MCP configs resolved in 95ms (awaited at +751ms)
+2026-04-21T08:40:30.224Z [DEBUG] Total LSP servers loaded: 0
+2026-04-21T08:40:30.225Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-04-21T08:40:30.228Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-04-21T08:40:30.229Z [DEBUG] LSP manager initialized with 0 servers
+2026-04-21T08:40:30.232Z [DEBUG] Cleared CA certificates cache
+2026-04-21T08:40:30.234Z [DEBUG] Cleared mTLS configuration cache
+2026-04-21T08:40:30.235Z [DEBUG] Cleared proxy agent cache
+2026-04-21T08:40:30.237Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-04-21T08:40:30.239Z [DEBUG] CA certs: Loaded 145 bundled root certificates
+2026-04-21T08:40:30.240Z [DEBUG] CA certs: system store returned empty
+2026-04-21T08:40:30.243Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-04-21T08:40:30.246Z [DEBUG] LSP server manager initialized successfully
+2026-04-21T08:40:30.248Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-04-21T08:40:30.259Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-04-21T08:40:30.264Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-04-21T08:40:30.266Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-04-21T08:40:30.331Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=disabled disabledBySettings=false model=claude-sonnet-4-6 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=false canEnterAuto=false
+2026-04-21T08:40:30.333Z [WARN] auto mode disabled: tengu_auto_mode_config.enabled === "disabled" (circuit breaker)
+2026-04-21T08:40:30.335Z [DEBUG] [auto-mode] kickOutOfAutoIfNeeded applying: ctx.mode=default ctx.prePlanMode=undefined reason=circuit-breaker
+2026-04-21T08:40:30.337Z [DEBUG] [auto-mode] verifyAutoModeGateAccess setAvailable: true -> false
+2026-04-21T08:40:35.853Z [DEBUG] [claudeai-mcp] Fetched 1 servers
+2026-04-21T08:40:35.872Z [DEBUG] [Bootstrap] Fetch ok
+2026-04-21T08:40:35.875Z [DEBUG] [Bootstrap] Cache unchanged, skipping write
+2026-04-21T08:40:35.884Z [DEBUG] Org fast mode: enabled
+2026-04-21T08:40:35.902Z [DEBUG] Ripgrep first use test: PASSED (mode=embedded, path=C:\Users\AbbasAli\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code\bin\claude.exe)
+2026-04-21T08:40:35.909Z [DEBUG] [MCP] claude.ai connectors: 1/1 not ready after 5000ms — proceeding; background connection continues
+2026-04-21T08:40:38.855Z [DEBUG] Grove: Using fresh cached config
+2026-04-21T08:40:38.869Z [DEBUG] MCP server "claude.ai Google Drive": Initializing claude.ai proxy transport for server mcpsrv_01791tVVfsps1jKEcyZ9AsmW
+2026-04-21T08:40:38.873Z [DEBUG] MCP server "claude.ai Google Drive": Using claude.ai proxy at https://mcp-proxy.anthropic.com/v1/mcp/mcpsrv_01791tVVfsps1jKEcyZ9AsmW
+2026-04-21T08:40:38.876Z [DEBUG] MCP server "claude.ai Google Drive": claude.ai proxy transport created successfully
+2026-04-21T08:40:38.887Z [DEBUG] MCP server "claude.ai Google Drive": Starting connection with timeout of 30000ms
+2026-04-21T08:40:39.251Z [DEBUG] Watching for changes in skill/command directories: C:\Users\AbbasAli\.claude\skills...
+2026-04-21T08:40:39.260Z [DEBUG] Watching for changes in setting files C:\Users\AbbasAli\.claude\settings.json...
+2026-04-21T08:40:39.317Z [DEBUG] rg error (signal=undefined, code=2, stderr: rg: C:\Users\AbbasAli\.claude\plugins\cache: IO error for operation on C:\Users\AbbasAli\.claude\plugins\cache: The system cannot find the file specified. (os error 2)
+), 0 results
+2026-04-21T08:40:39.385Z [DEBUG] LSP server manager shut down successfully
