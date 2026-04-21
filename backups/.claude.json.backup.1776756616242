@@ -1,0 +1,27 @@
+{
+  "installMethod": "native",
+  "autoUpdates": false,
+  "firstStartTime": "2026-04-21T07:13:21.731Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "migrationVersion": 11,
+  "userID": "259de8f3ecad670d4845f4b0ebfd68f5961dd85730dc0684a25fab8f0dd4c036",
+  "changelogLastFetched": 1776755602576,
+  "autoUpdatesProtectedForNative": true,
+  "oauthAccount": {
+    "accountUuid": "d44302ef-26e5-4c0f-89df-e07a1d94b5b0",
+    "emailAddress": "abbasalit2301@gmail.com",
+    "organizationUuid": "8c0a8f4b-a600-478c-9b4a-811d7da89182",
+    "hasExtraUsageEnabled": true,
+    "billingType": "stripe_subscription",
+    "accountCreatedAt": "2026-03-24T17:19:03.646073Z",
+    "subscriptionCreatedAt": "2026-03-24T17:24:38.763371Z",
+    "displayName": "Abbas Ali",
+    "organizationRole": "admin",
+    "workspaceRole": null,
+    "organizationName": "abbasalit2301@gmail.com's Organization"
+  },
+  "claudeCodeFirstTokenDate": "2026-03-24T17:30:14.207026Z",
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "2.1.116"
+}
